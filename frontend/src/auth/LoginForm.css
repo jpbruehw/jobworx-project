@@ -1,0 +1,23 @@
+.LoginForm {
+  background-color: rgb(52, 181, 203);
+  padding: 15px;
+  color: white;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1.5px solid black;
+  margin-top: 10vh;
+  width: 90%;
+}
+.LoginForm-button {
+  background-color: darkred;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+}
+.Form-heading {
+  margin-bottom: 2vh;
+}
+.LoginForm > form input {
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1px solid black;
+}
+.LoginForm-button:hover {
+  background-color: rgb(187, 68, 68);
+}

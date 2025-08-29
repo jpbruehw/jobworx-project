@@ -1,0 +1,19 @@
+.SpinnerContainer {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 25%;
+}
+
+.Spinner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 50%;
+}
+.spinner-heading {
+  display: block;
+  text-align: center;
+  color: rgb(52, 181, 203);
+  text-decoration: underline dotted;
+}

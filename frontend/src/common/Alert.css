@@ -1,0 +1,12 @@
+.AlertContainer {
+  width: 50vw;
+  margin: auto;
+  margin-top: 2.5vh;
+  margin-bottom: 1vh;
+}
+@media (max-width: 768px) {
+  .AlertContainer {
+    margin-top: 5vh;
+    width: 90%;
+  }
+}

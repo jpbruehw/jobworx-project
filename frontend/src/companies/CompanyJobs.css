@@ -1,0 +1,35 @@
+.CompanyDetail-info {
+  height: 100%;
+  margin-top: 5vh;
+}
+.CompanyDetail-header {
+  color: black;
+}
+.CompanyDetails-Container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  width: 60%;
+  margin-bottom: 10vh;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1px solid black;
+  margin: auto;
+}
+.CompanyDetail-stats.list-group.list-group-flush {
+  padding: 1%;
+  width: 95%;
+}
+.CompanyDetail-logo {
+  height: 100%;
+  background-color: rgb(52, 181, 203);
+}
+.CompanyDetail-logo > img {
+  padding: 5%;
+  height: 100%;
+}
+@media (max-width: 768px) {
+  .CompanyDetails-Container {
+    width: 90%;
+  }
+}

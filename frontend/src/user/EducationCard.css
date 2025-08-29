@@ -1,0 +1,41 @@
+.EducationCard {
+  border-radius: 0;
+  border: 1px solid black;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  width: 45%;
+}
+.EducationCard-header {
+  border-bottom: 1px solid black;
+}
+.EducationCard-title {
+  text-align: left;
+}
+.EducationCard-edit-button {
+  background-color: rgb(52, 181, 203);
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+}
+.Education-card-single {
+  border-radius: 0;
+  border: 1px solid black;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  width: 100%;
+}
+@media (max-width: 1125px) {
+  .EducationCard {
+    width: 100%;
+    height: auto;
+  }
+  .EducationCard-edit-button {
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .EducationCard-edit-button {
+    width: 100%;
+  }
+}
+@media (min-width: 1950px) {
+  .EducationCard {
+    height: auto;
+  }
+}

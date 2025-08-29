@@ -1,0 +1,6 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+body {
+  background-color: white;
+  padding-top: 10vh;
+  margin: 0;
+}

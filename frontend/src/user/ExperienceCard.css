@@ -1,0 +1,21 @@
+.ExperienceCard {
+  border-radius: 0;
+  border: 1px solid black;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+}
+.ExperienceCard-header {
+  border-bottom: 1px solid black;
+  text-align: left;
+}
+/* .card-title {
+  text-align: left;
+} */
+.ExperienceCard-edit-button {
+  background-color: rgb(52, 181, 203);
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+}
+@media (max-width: 768px) {
+  .ExperienceCard-edit-button {
+    width: 100%;
+  }
+}

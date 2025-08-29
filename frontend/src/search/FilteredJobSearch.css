@@ -1,0 +1,45 @@
+.JobSearch-container {
+  margin-top: 5vh;
+}
+
+.JobSearch-form {
+  margin: auto;
+  margin-bottom: 5vh;
+  background-color: rgb(52, 181, 203);
+  padding: 15px;
+  padding-bottom: 50px;
+  color: white;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1.5px solid black;
+  max-width: 60vw;
+}
+.JobSearch-form select {
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1px solid black;
+}
+#company-job-search-input {
+  cursor: text;
+}
+.JobSearch-form-button {
+  background-color: darkred;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+}
+.JobSearch-form-button:hover {
+  background-color: rgb(187, 68, 68);
+}
+.JobSearch-form input {
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1px solid black;
+}
+.JobSearch-switch input:checked {
+  background-color: rgb(52, 181, 203);
+  border: 1px solid black;
+}
+.JobSearch-no-results {
+  text-align: center;
+}
+@media (max-width: 768px) {
+  .JobSearch-form {
+    max-width: 85vw;
+  }
+}

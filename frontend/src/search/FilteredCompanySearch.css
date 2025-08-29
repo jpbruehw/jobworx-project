@@ -1,0 +1,45 @@
+.CompanySearch-container {
+  margin-top: 5vh;
+}
+.CompanySearch-form {
+  margin: auto;
+  margin-bottom: 5vh;
+  background-color: rgb(52, 181, 203);
+  padding-top: 15px;
+  padding-right: 15px;
+  padding-left: 15px;
+  padding-bottom: 50px;
+  color: white;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1.5px solid black;
+  max-width: 65vw;
+}
+.CompanySearch-form > h2 {
+  text-align: center;
+}
+.CompanySearch-form select {
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1px solid black;
+}
+.CompanySearch-button {
+  background-color: darkred;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+}
+.CompanySearch-button:hover {
+  background-color: rgb(239, 127, 127);
+}
+.CompanySearch-form input {
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1px solid black;
+}
+h4 {
+  text-align: center;
+}
+@media (max-width: 768px) {
+  .CompanySearch-form {
+    max-width: 85vw;
+  }
+  .CompanySearch-button {
+    width: 100%;
+  }
+}

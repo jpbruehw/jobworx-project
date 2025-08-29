@@ -1,0 +1,36 @@
+#delete-modal-dialog {
+  max-height: 25vh;
+  top: 20%;
+}
+#delete-modal-dialog {
+  max-height: 25vh;
+  top: 20%;
+}
+#delete-modal-body {
+  font-size: 1.2rem;
+}
+.modal-footer button {
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  margin-left: 1vw;
+}
+@media (min-height: 1000px) {
+  #delete-modal-dialog {
+    max-height: 22vh;
+  }
+}
+@media (max-width: 768px) {
+  #delete-modal-dialog {
+    max-height: 30vh;
+    max-width: 70%;
+    margin: auto;
+  }
+  #DeleteProfile-button {
+    width: 100%;
+  }
+}
+@media (max-width: 400px) {
+  #delete-modal-dialog {
+    max-height: 40vh;
+    max-width: 80%;
+  }
+}

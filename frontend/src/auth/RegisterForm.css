@@ -1,0 +1,38 @@
+.RegisterForm {
+  background-color: #92a0f1;
+  padding: 15px;
+  color: white;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1.5px solid black;
+  margin-top: 5vh;
+  width: 50%;
+  margin-bottom: 5vh;
+}
+.enterprise-tag {
+  font-weight: bold;
+}
+.RegisterForm select {
+  color: rgb(94, 96, 98);
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1px solid black;
+}
+.RegisterForm-button {
+  background-color: darkred;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+}
+.RegisterForm-button:hover {
+  background-color: rgb(239, 127, 127);
+}
+.RegisterForm > form input {
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1px solid black;
+}
+@media (max-width: 768px) {
+  .RegisterForm {
+    width: 90%;
+    margin-top: 8vh;
+  }
+  .RegisterForm-button {
+    width: 100%;
+  }
+}

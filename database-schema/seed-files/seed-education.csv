@@ -1,0 +1,71 @@
+id,username,edu_start,edu_end,institution,type
+1,jsmith,2018,2022,Babson University,Bachelor of Science in Business Administration
+2,jsmith,2023,2025,Harvard Business School,MBA with Concentration in Data Analytics
+3,ahernandez,2016,2020,Boston University,Bachelor of Computer Science
+4,ahernandez,2022,2024,University of North Carolina at Charlotte,Master of Science in Data Analytics
+5,connerj,2015,2019,UCLA,Bachelor of Science in Business Administration
+6,connerj,2020,2022,Stanford University,Master of Business Administration
+7,amiller,2014,2018,"University of California, Berkeley",Bachelor of Arts in Economics
+8,amiller,2019,2021,London School of Economics and Political Science,Master of Science in Finance
+9,dgarcia,2017,2021,Massachusetts Institute of Technology (MIT),Bachelor of Science in Computer Science
+10,dgarcia,2022,2024,Carnegie Mellon University,Master of Science in Machine Learning
+11,lchen,2016,2020,University of Southern California,Bachelor of Science in Electrical Engineering
+12,lchen,2021,2023,Georgia Institute of Technology,Master of Science in Computer Engineering
+13,mrobinson,2018,2022,University of Texas at Austin,Bachelor of Arts in Psychology
+14,mrobinson,2023,2025,Columbia University,Master of Social Work
+15,tpatel,2017,2021,Rutgers University,Bachelor of Science in Information Technology
+16,tpatel,2022,2024,New York University,Master of Science in Business Analytics
+17,ksmith,2015,2019,University of Florida,Bachelor of Science in Mechanical Engineering
+18,ksmith,2020,2022,Massachusetts Institute of Technology (MIT),Master of Engineering in Robotics
+19,jwilson,2016,2020,University of Michigan,Bachelor of Arts in Political Science
+20,jwilson,2021,2023,Harvard Law School,Juris Doctor (JD)
+21,clee,2019,2023,Stanford University,Bachelor of Science in Computer Science
+22,clee,2024,2026,"University of California, Berkeley",Master of Information Management and Systems
+23,jwilliams,2018,2022,Princeton University,Bachelor of Science in Chemistry
+24,jwilliams,2023,2025,Johns Hopkins University,Doctor of Medicine (MD)
+25,tlewis,2017,2021,University of Chicago,Bachelor of Arts in Economics
+26,tlewis,2022,2024,London School of Economics and Political Science,Master of Public Policy
+27,mroberts,2016,2020,Penn State University,Bachelor of Science in Marketing
+28,mroberts,2021,2023,Wharton School of Business,Master of Business Administration
+29,wjohnson,2019,2023,"University of California, Los Angeles (UCLA)",Bachelor of Arts in Psychology
+30,wjohnson,2024,2026,University of Southern California,Master of Social Work
+31,jjones,2017,2021,Stanford University,Bachelor of Science in Computer Engineering
+32,jjones,2022,2024,Massachusetts Institute of Technology (MIT),Master of Computer Science
+33,kkim,2018,2022,Harvard University,Bachelor of Arts in Economics
+34,kkim,2023,2025,London School of Economics and Political Science,Master of Science in International Relations
+35,jturner,2015,2019,University of Pennsylvania,Bachelor of Science in Finance
+36,jturner,2020,2022,Kellogg School of Management,Master of Business Administration
+37,rwhite,2016,2020,Duke University,Bachelor of Science in Computer Science
+38,rwhite,2021,2023,University of North Carolina at Chapel Hill,Master of Information Science
+39,pcooper,2017,2021,Cornell University,Bachelor of Arts in Sociology
+40,pcooper,2022,2024,Columbia University,Master of Public Health
+41,awatson,2016,2020,"University of California, Berkeley",Bachelor of Science in Electrical Engineering and Computer Sciences
+42,rlee,2017,2021,Stanford University,Bachelor of Arts in Psychology
+43,jmartinez,2015,2019,University of Texas at Austin,Bachelor of Science in Computer Science
+44,scohen,2018,2022,Harvard University,Bachelor of Arts in Economics
+45,lscott,2016,2020,University of Southern California,Bachelor of Science in Business Administration
+46,cnguyen,2017,2021,Massachusetts Institute of Technology (MIT),Bachelor of Science in Computer Science
+47,kwalker,2016,2020,Cornell University,Bachelor of Science in Electrical and Computer Engineering
+48,mstewart,2015,2019,University of Florida,Bachelor of Science in Biology
+49,tperez,2018,2022,University of Miami,Bachelor of Business Administration
+50,lpham,2017,2021,"University of California, Irvine",Bachelor of Science in Computer Science
+51,mwilson,2016,2020,University of Michigan,Bachelor of Arts in Political Science
+52,jrodriguez,2019,2023,Columbia University,Bachelor of Science in Mechanical Engineering
+53,sphillips,2018,2022,Duke University,Bachelor of Science in Electrical and Computer Engineering
+54,mlopez,2017,2021,University of Arizona,Bachelor of Science in Nursing
+55,kkhan,2016,2020,Rutgers University,Bachelor of Arts in Communication
+56,jthomas,2015,2019,University of Pennsylvania,Bachelor of Science in Computer Science
+57,rjohnson,2017,2021,Stanford University,Bachelor of Arts in Economics
+58,tpham,2018,2022,"University of California, Los Angeles (UCLA)",Bachelor of Science in Biochemistry
+59,nmiller,2016,2020,Princeton University,Bachelor of Science in Chemical Engineering
+60,pbrooks,2017,2021,University of Florida,Bachelor of Arts in English
+61,jhernandez,2019,2023,New York University,Bachelor of Business Administration
+62,cwong,2016,2020,University of Illinois at Urbana-Champaign,Bachelor of Science in Computer Engineering
+63,dgrant,2018,2022,Massachusetts Institute of Technology (MIT),Bachelor of Science in Aerospace Engineering
+64,alee,2017,2021,"University of California, Berkeley",Bachelor of Arts in Political Economy
+65,bchen,2016,2020,University of Texas at Austin,Bachelor of Science in Electrical Engineering
+66,mthompson,2015,2019,University of Pennsylvania,Bachelor of Science in Finance
+67,rwilson,2016,2020,"University of California, Los Angeles (UCLA)",Bachelor of Arts in Sociology
+68,knguyen,2017,2021,Stanford University,Bachelor of Science in Computer Science
+69,mbrooks,2018,2022,University of Michigan,Bachelor of Arts in Psychology
+70,ctran,2016,2020,"University of California, Berkeley",Bachelor of Science in Computer Science

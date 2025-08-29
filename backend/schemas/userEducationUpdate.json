@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "http://our.company.com/jobUpdate.schema.json",
+  "type": "object",
+  "properties": {
+    "eduType": {
+      "type": "string"
+    },
+    "eduStart": {
+      "type": "integer",
+      "minimum": 1924
+    },
+    "eduEnd": {
+      "type": "integer",
+      "minimum": 1924
+    },
+    "institution": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "required": []
+}

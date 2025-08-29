@@ -1,0 +1,65 @@
+.ProfileForm-container {
+  margin-top: 5vh;
+}
+.ProfileForm {
+  margin: 0 auto;
+  margin-bottom: 5vh;
+  background-color: #92a0f1;
+  padding-top: 15px;
+  padding-right: 30px;
+  padding-left: 30px;
+  padding-bottom: 20px;
+  color: white;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1.5px solid black;
+  max-width: 40vw;
+}
+.ProfileForm input {
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1px solid black;
+}
+.ProfileForm textarea {
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1px solid black;
+  height: 10vh;
+  resize: none;
+}
+#username-edit-form {
+  cursor: not-allowed;
+}
+.ProfileForm select {
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1px solid black;
+}
+.ProfileForm-buttons {
+  display: flex;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.ProfileForm-buttons > button {
+  margin-left: 1vw;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  background-color: rgb(52, 181, 203);
+}
+.ProfileForm-button:hover {
+  background-color: rgba(52, 181, 203, 0.7);
+}
+@media (max-width: 768px) {
+  .ProfileForm-buttons {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+  }
+  .ProfileForm {
+    max-width: 85vw;
+  }
+  .ProfileForm-buttons button {
+    margin-top: 2vh;
+  }
+  .ProfileForm-buttons > * {
+    margin-left: 0px;
+    width: 100%;
+  }
+}

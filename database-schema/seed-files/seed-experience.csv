@@ -1,0 +1,148 @@
+id,username,role_start,role_end,role,description,company
+1,jsmith,2015,2017,Software Engineer,Worked directly with clients to create bespoke software solutions resulting in an average cost reduction of 35%.,Boston IT Consulting Inc.
+2,jsmith,2018,2019,Project Manager,"Led a team of ten data engineers to improve data management processes and reduce management workloads by 25% every month, resulting in average monthly cost reductions of $20,000.",BioPharma Solutions
+3,ahernandez,2016,2019,Software Developer,"Developed and maintained software solutions, ensuring optimal functionality",TechSolutions Inc
+4,ahernandez,2020,2021,Data Analyst,Analyzed and interpreted data sets to extract valuable insights for business decision-making,DataInsight Analytics
+5,ahernandez,2022,,Project Coordinator,Coordinated project activities and ensured timely delivery of milestones,ProjectX Management
+6,connerj,2014,2017,Junior Business Analyst,"Assisted in analyzing business processes, contributing to process optimization efforts",BusinessOptimize Consulting
+7,connerj,2018,2021,HR Specialist,"Managed recruitment processes, conducted interviews, and facilitated onboarding programs",TalentConnect Solutions
+8,connerj,2022,,Operations Manager,"Oversaw daily operations, streamlined workflows, and implemented efficiency improvements",OptiOps Management
+9,amiller,2017,2019,Marketing Coordinator,"Executed marketing campaigns, managed social media, and conducted market research",BuzzMark Marketing
+10,amiller,2020,2022,Product Manager,"Led the development and launch of new products, driving revenue growth by 15%",ProductLaunch Innovations
+11,amiller,2023,,UX/UI Designer,"Designed user interfaces, ensuring a seamless and visually appealing user experience",DesignCraft Studios
+12,dgarcia,2015,2018,Research Assistant,"Assisted in conducting experiments, collected and analyzed data for research projects",SciTech Research Institute
+13,dgarcia,2019,2022,Lab Manager,"Managed laboratory operations, supervised staff, and ensured compliance with safety protocols",LabPro Innovations
+14,dgarcia,2023,,Quality Assurance Analy,"st Evaluated software quality, identified defects, and contributed to the improvement of software",QualityTech Solutions
+15,lchen,2016,2018,Financial Analyst,"Conducted financial analysis, prepared reports, and provided insights for decision-making",FinanceInsight Advisory
+16,lchen,2019,2021,Business Consultant,"Advised clients on business strategies, process improvements, and technology adoption",ConsultWise Solutions
+17,lchen,2022,,Operations Analyst,"Analyzed operational processes, identified inefficiencies, and recommended improvements",OpsOptimize Consulting
+18,mrobinson,2018,2020,IT Support Specialist,"Provided technical support to end-users, resolved IT issues, and ensured system reliability",TechSupport Solutions
+19,mrobinson,2021,2023,Systems Administrator,"Administered and maintained IT systems, implemented security measures, and optimized performance",SysAdmin Pro Services
+20,mrobinson,2024,,Network Engineer,"Designed and managed network infrastructure, ensuring high availability and performance",NetWorks Engineering
+21,tpatel,2017,2019,Customer Service Rep,"Interacted with customers, addressed inquiries, and provided excellent customer support",ServicePlus Solutions
+22,tpatel,2020,2022,Sales Representative,"Managed sales accounts, conducted product presentations, and achieved quarterly targets",SalesHub Technologies
+23,tpatel,2023,,Account Manager,"Built and maintained client relationships, ensuring customer satisfaction and loyalty",KeyAccounts Management
+24,ksmith,2015,2018,Junior Web Developer,"Contributed to web development projects, coding and implementing website features",WebCraft Studios
+25,ksmith,2019,2022,Database Administrator,"Managed databases, optimized performance, and ensured data integrity for various applications",DBOptimize Solutions
+26,ksmith,2023,,IT Project Manager,"Oversaw IT projects, coordinated teams, and ensured successful project delivery",ITProject Solutions
+27,jwilson,2018,2020,Research Associate,"Conducted research experiments, collected data, and assisted in data analysis",SciTech Research Institute
+28,jwilson,2021,2023,Data Scientist,"Developed machine learning models, analyzed data, and generated actionable insights",DataInnovate Analytics
+29,jwilson,2024,,Senior Analyst,"Provided analytical support, interpreted data trends, and contributed to strategic decision-making",AnalyticsPro Solutions
+30,clee,2017,2019,Marketing Specialist,"Executed marketing campaigns, managed digital presence, and conducted market research",MarketImpact Strategies
+31,clee,2020,2022,Content Strategist,"Developed content strategies, created engaging content, and managed content distribution",ContentCraft Studios
+32,clee,2023,,Brand Manager,"Oversaw brand development, implemented marketing initiatives, and ensured brand consistency",BrandVision Marketing
+33,jwilliams,2016,2018,Software Developer,Collaborated with cross-functional teams to deliver high-quality software solutions,TechSolutions Inc
+34,jwilliams,2019,2021,Project Manager,"Led project planning and execution, ensuring timely delivery and client satisfaction",ProjectX Management
+35,jwilliams,2022,,Senior Software Engineer,Currently leading a team in developing innovative software solutions for diverse clients,InnovateTech Solutions
+36,tlewis,2015,2017,Data Analyst,"Analyzed and interpreted data, providing valuable insights for business decision-making",DataInsight Analytics
+37,tlewis,2018,2020,Business Intelligence A,"nalyst  Developed and maintained BI reports, contributing to data-driven decision-making",Insightful Solutions
+38,tlewis,2021,,Data Science Manager,"Leading a data science team, implementing advanced analytics solutions for business challenges",DataStrive Innovations
+39,mroberts,2017,2019,UX/UI Designer,"Designed user interfaces, ensuring a seamless and visually appealing user experience",DesignCraft Studios
+40,mroberts,2020,2022,Product Manager,"Led the development and launch of new products, driving revenue growth by 15%",ProductLaunch Innovations
+41,mroberts,2023,,Head of Product,"Currently overseeing the product team, guiding product strategy and innovation",InnovateTech Solutions
+42,wjohnson,2018,2020,Junior Web Developer,"Contributed to web development projects, coding and implementing website features",WebCraft Studios
+43,wjohnson,2021,2023,Database Administrator,"Managed databases, optimized performance, and ensured data integrity for various applications",DBOptimize Solutions
+44,wjohnson,2024,,IT Project Manager,"Oversaw IT projects, coordinated teams, and ensured successful project delivery",ITProject Solutions
+45,jjones,2015,2017,Marketing Specialist,"Executed marketing campaigns, managed digital presence, and conducted market research",MarketImpact Strategies
+46,jjones,2018,2020,Content Strategist,"Developed content strategies, created engaging content, and managed content distribution",ContentCraft Studios
+47,jjones,2021,,Brand Manager,"Currently overseeing brand development, implementing marketing initiatives, and ensuring brand consistency",BrandVision Marketing
+48,kkim,2017,2019,Junior Business Analyst,"Assisted in analyzing business processes, contributing to process optimization efforts",BusinessOptimize Consulting
+49,kkim,2020,2022,HR Specialist,"Managed recruitment processes, conducted interviews, and facilitated onboarding programs",TalentConnect Solutions
+50,kkim,2023,,Operations Manager,"Currently overseeing daily operations, streamlining workflows, and implementing efficiency improvements",OptiOps Management
+51,jturner,2016,2018,Research Assistant,"Assisted in conducting experiments, collected and analyzed data for research projects",SciTech Research Institute
+52,jturner,2019,2021,Lab Manager,"Managed laboratory operations, supervised staff, and ensured compliance with safety protocols",LabPro Innovations
+53,jturner,2022,,Quality Assurance Analy,"st Evaluated software quality, identified defects, and contributed to the improvement of software",QualityTech Solutions
+54,rwhite,2015,2017,Customer Service Rep,"Interacted with customers, addressed inquiries, and provided excellent customer support",ServicePlus Solutions
+55,rwhite,2018,2020,Sales Representative,"Managed sales accounts, conducted product presentations, and achieved quarterly targets",SalesHub Technologies
+56,rwhite,2021,,Account Manager,"Currently building and maintaining client relationships, ensuring customer satisfaction and loyalty",KeyAccounts Management
+57,pcooper,2017,2019,Junior Data Analyst,"Assisted in data analysis, generated reports, and contributed to data-driven decision-making",DataInnovate Analytics
+58,pcooper,2020,2022,Data Scientist,"Developed and deployed machine learning models, providing valuable insights for business challenges",SciTech Analytics
+59,pcooper,2023,,Senior Analyst,"Currently providing analytical support, interpreting data trends, and contributing to strategic decision-making",AnalyticsPro Solutions
+60,awatson,2018,2020,Marketing Coordinator,"Executed marketing campaigns, managed social media, and conducted market research",BuzzMark Marketing
+61,awatson,2021,,Product Manager,"Led the development and launch of new products, driving revenue growth by 15%",ProductLaunch Innovations
+62,rlee,2017,2019,Software Engineer,"Developed and maintained software solutions, ensuring optimal functionality",TechSolutions Inc
+63,rlee,2020,2022,Project Manager,"Led a team of ten data engineers to improve data management processes and reduce management workloads by 25% every month, resulting in average monthly cost reductions of $20,000",BioPharma Solutions
+64,rlee,2023,,Lead Software Engineer,Leading a team of ten developers creating software solutions for the fintech sector that improve payment speed and reduce human error,FinBank Solutions
+65,jmartinez,2015,2018,Research Scientist,"Conducted experiments, collected and analyzed data, and contributed to research projects",SciTech Research Institute
+66,jmartinez,2019,2022,Senior Scientist,"Led research initiatives, managed research teams, and contributed to scientific publications",SciTech Research Institute
+67,jmartinez,2023,,Research Director,"Currently overseeing research strategy and direction, ensuring alignment with organizational goals",SciTech Research Institute
+68,scohen,2016,2019,Graphic Designer,"Created visual designs, illustrations, and layouts for various digital and print materials",DesignCraft Studios
+69,scohen,2020,2022,Art Director,"Led the creative team, provided artistic direction, and ensured the delivery of visually stunning designs",CreativeVision Studios
+70,scohen,2023,,Creative Director,"Currently shaping the overall creative vision, overseeing design projects, and ensuring creative excellence",DesignMinds Creative
+71,lscott,2017,2019,Junior Software Develop,"er Contributed to software development projects, coding and implementing features",CodeCraft Innovations
+72,lscott,2020,2022,Software Engineer,"Developed and maintained software solutions, ensuring high performance and reliability",InnovateTech Solutions
+73,lscott,2023,,Technical Lead,"Currently leading a technical team, providing guidance and expertise in software development",TechLead Solutions
+74,cnguyen,2018,2020,Marketing Specialist,"Executed marketing campaigns, managed digital presence, and conducted market research",MarketImpact Strategies
+75,cnguyen,2021,2022,Content Strategist,"Developed content strategies, created engaging content, and managed content distribution",ContentCraft Studios
+76,cnguyen,2023,,Brand Manager,"Oversaw brand development, implemented marketing initiatives, and ensured brand consistency",BrandVision Marketing
+77,kwalker,2016,2018,Financial Analyst,"Conducted financial analysis, prepared reports, and provided insights for decision-making",FinanceInsight Advisory
+78,kwalker,2019,2021,Business Consultant,"Advised clients on business strategies, process improvements, and technology adoption",ConsultWise Solutions
+79,kwalker,2022,,Operations Analyst,"Analyzed operational processes, identified inefficiencies, and recommended improvements",OpsOptimize Consulting
+80,mstewart,2017,2019,IT Support Specialist,"Provided technical support to end-users, resolved IT issues, and ensured system reliability",TechSupport Solutions
+81,mstewart,2020,2022,Systems Administrator,"Administered and maintained IT systems, implemented security measures, and optimized performance",SysAdmin Pro Services
+82,mstewart,2023,,Network Engineer,"Designed and managed network infrastructure, ensuring high availability and performance",NetWorks Engineering
+83,tperez,2018,2020,Customer Service Rep,"Interacted with customers, addressed inquiries, and provided excellent customer support",ServicePlus Solutions
+84,tperez,2021,2023,Sales Representative,"Managed sales accounts, conducted product presentations, and achieved quarterly targets",SalesHub Technologies
+85,tperez,2024,,Account Manager,"Built and maintained client relationships, ensuring customer satisfaction and loyalty",KeyAccounts Management
+86,lpham,2017,2019,Junior Web Developer,"Contributed to web development projects, coding and implementing website features",WebCraft Studios
+87,lpham,2020,2022,Database Administrator,"Managed databases, optimized performance, and ensured data integrity for various applications",DBOptimize Solutions
+88,lpham,2023,,IT Project Manager,"Oversaw IT projects, coordinated teams, and ensured successful project delivery",ITProject Solutions
+89,mwilson,2018,2020,Research Associate,"Conducted research experiments, collected data, and assisted in data analysis",SciTech Research Institute
+90,mwilson,2021,2023,Data Scientist,"Developed machine learning models, analyzed data, and generated actionable insights",DataInnovate Analytics
+91,mwilson,2024,,Senior Analyst,"Provided analytical support, interpreted data trends, and contributed to strategic decision-making",AnalyticsPro Solutions
+92,jrodriguez,2016,2019,Marketing Coordinator,"Executed marketing campaigns, managed social media, and conducted market research",BuzzMark Marketing
+93,jrodriguez,2020,2022,Product Manager,"Led the development and launch of new products, driving revenue growth by 15%",ProductLaunch Innovations
+94,jrodriguez,2023,,UX/UI Designer,"Designed user interfaces, ensuring a seamless and visually appealing user experience",DesignCraft Studios
+95,sphillips,2017,2019,Research Assistant,"Assisted in conducting experiments, collected and analyzed data for research projects",SciTech Research Institute
+96,sphillips,2020,2021,Lab Manager,"Managed laboratory operations, supervised staff, and ensured compliance with safety protocols",LabPro Innovations
+97,sphillips,2022,,Quality Assurance Analy,"st Evaluated software quality, identified defects, and contributed to the improvement of software",QualityTech Solutions
+98,mlopez,2018,2020,Software Engineer,"Developed and maintained software solutions, ensuring optimal functionality",TechSolutions Inc
+99,mlopez,2021,,Lead Software Engineer,Leading a team of ten developers creating software solutions for the fintech sector that improve payment speed and reduce human error,FinBank Solutions
+100,kkhan,2017,2019,Junior Data Analyst,"Assisted in data analysis, generated reports, and contributed to data-driven decision-making",DataInnovate Analytics
+101,kkhan,2020,2022,Data Scientist,"Developed and deployed machine learning models, providing valuable insights for business challenges",SciTech Analytics
+102,kkhan,2023,,Senior Analyst,"Currently providing analytical support, interpreting data trends, and contributing to strategic decision-making",AnalyticsPro Solutions
+103,jthomas,2018,2020,Marketing Coordinator,"Executed marketing campaigns, managed social media, and conducted market research",BuzzMark Marketing
+104,jthomas,2021,2022,Product Manager,"Led the development and launch of new products, driving revenue growth by 15%",ProductLaunch Innovations
+105,jthomas,2023,,UX/UI Designer,"Designed user interfaces, ensuring a seamless and visually appealing user experience",DesignCraft Studios
+106,rjohnson,2017,2019,Research Scientist,"Conducted experiments, collected and analyzed data, and contributed to research projects",SciTech Research Institute
+107,rjohnson,2020,2021,Senior Scientist,"Led research initiatives, managed research teams, and contributed to scientific publications",SciTech Research Institute
+108,rjohnson,2022,,Research Director,"Currently overseeing research strategy and direction, ensuring alignment with organizational goals",SciTech Research Institute
+109,tpham,2010,2013,Marketing Specialist,Executed marketing campaigns managed digital presence and conducted market research,MarketImpact Strategies
+110,tpham,2014,2018,Content Strategist,Developed content strategies created engaging content and managed content distribution,ContentCraft Studios
+111,tpham,2019,,Brand Manager,Oversaw brand development implemented marketing initiatives and ensured brand consistency,BrandVision Marketing
+112,nmiller,2005,2009,Junior Business Analyst,Assisted in analyzing business processes contributing to process optimization efforts,BusinessOptimize Consulting
+113,nmiller,2010,2014,HR Specialist,Managed recruitment processes conducted interviews and facilitated onboarding programs,TalentConnect Solutions
+114,nmiller,2015,,Operations Manager,Currently overseeing daily operations streamlining workflows and implementing efficiency improvements,OptiOps Management
+115,pbrooks,2007,2011,Financial Analyst,Conducted financial analysis prepared reports and provided insights for decision-making,FinanceInsight Advisory
+116,pbrooks,2012,2016,Business Consultant,Advised clients on business strategies process improvements and technology adoption,ConsultWise Solutions
+117,pbrooks,2017,,Operations Analyst,Analyzed operational processes identified inefficiencies and recommended improvements,OpsOptimize Consulting
+118,jhernandez,2003,2007,IT Support Specialist,Provided technical support to end-users resolved IT issues and ensured system reliability,TechSupport Solutions
+119,jhernandez,2008,2012,Systems Administrator,Administered and maintained IT systems implemented security measures and optimized performance,SysAdmin Pro Services
+120,jhernandez,2013,,Network Engineer,Designed and managed network infrastructure ensuring high availability and performance,NetWorks Engineering
+121,cwong,2004,2008,Marketing Specialist,Executed marketing campaigns managed digital presence and conducted market research,MarketImpact Strategies
+122,cwong,2009,2013,Content Strategist,Developed content strategies created engaging content and managed content distribution,ContentCraft Studios
+123,cwong,2014,,Brand Manager,Oversaw brand development implemented marketing initiatives and ensured brand consistency,BrandVision Marketing
+124,dgrant,2006,2010,Financial Analyst,Conducted financial analysis prepared reports and provided insights for decision-making,FinanceInsight Advisory
+125,dgrant,2011,2015,Business Consultant,Advised clients on business strategies process improvements and technology adoption,ConsultWise Solutions
+126,dgrant,2016,,Operations Analyst,Analyzed operational processes identified inefficiencies and recommended improvements,OpsOptimize Consulting
+127,alee,2009,2013,IT Support Specialist,Provided technical support to end-users resolved IT issues and ensured system reliability,TechSupport Solutions
+128,alee,2014,2018,Systems Administrator,Administered and maintained IT systems implemented security measures and optimized performance,SysAdmin Pro Services
+129,alee,2019,,Network Engineer,Designed and managed network infrastructure ensuring high availability and performance,NetWorks Engineering
+130,bchen,2005,2009,Marketing Specialist,Executed marketing campaigns managed digital presence and conducted market research,MarketImpact Strategies
+131,bchen,2010,2014,Content Strategist,Developed content strategies created engaging content and managed content distribution,ContentCraft Studios
+132,bchen,2015,,Brand Manager,Oversaw brand development implemented marketing initiatives and ensured brand consistency,BrandVision Marketing
+133,mthompson,2008,2012,Financial Analyst,Conducted financial analysis prepared reports and provided insights for decision-making,FinanceInsight Advisory
+134,mthompson,2013,2017,Business Consultant,Advised clients on business strategies process improvements and technology adoption,ConsultWise Solutions
+135,mthompson,2018,,Operations Analyst,Analyzed operational processes identified inefficiencies and recommended improvements,OpsOptimize Consulting
+136,rwilson,2006,2010,Marketing Specialist,Executed marketing campaigns managed digital presence and conducted market research,MarketImpact Strategies
+137,rwilson,2011,2015,Content Strategist,Developed content strategies created engaging content and managed content distribution,ContentCraft Studios
+138,rwilson,2016,,Brand Manager,Oversaw brand development implemented marketing initiatives and ensured brand consistency,BrandVision Marketing
+139,knguyen,2002,2006,Financial Analyst,Conducted financial analysis prepared reports and provided insights for decision-making,FinanceInsight Advisory
+140,knguyen,2007,2011,Business Consultant,Advised clients on business strategies process improvements and technology adoption,ConsultWise Solutions
+141,knguyen,2012,,Operations Analyst,Analyzed operational processes identified inefficiencies and recommended improvements,OpsOptimize Consulting
+142,mbrooks,2003,2007,Marketing Specialist,Executed marketing campaigns managed digital presence and conducted market research,MarketImpact Strategies
+143,mbrooks,2008,2012,Content Strategist,Developed content strategies created engaging content and managed content distribution,ContentCraft Studios
+144,mbrooks,2013,,Brand Manager,Oversaw brand development implemented marketing initiatives and ensured brand consistency,BrandVision Marketing
+145,ctran,2009,2013,IT Support Specialist,Provided technical support to end-users resolved IT issues and ensured system reliability,TechSupport Solutions
+146,ctran,2014,2018,Systems Administrator,Administered and maintained IT systems implemented security measures and optimized performance,SysAdmin Pro Services
+147,ctran,2019,,Network Engineer,Designed and managed network infrastructure ensuring high availability and performance,NetWorks Engineering

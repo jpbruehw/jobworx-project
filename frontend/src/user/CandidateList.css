@@ -1,0 +1,13 @@
+.CandidateList-container {
+  margin-top: 3vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 70%;
+}
+@media (max-width: 768px) {
+  .CandidateList-container {
+    width: 95%;
+  }
+}

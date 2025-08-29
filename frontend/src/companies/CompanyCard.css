@@ -1,0 +1,60 @@
+.CompanyCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 80vw;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1.5px solid black;
+  border-radius: 0px;
+}
+
+.CompanyCard-logo {
+  display: none;
+}
+
+.CompanyCard-button {
+  background-color: rgb(52, 181, 203);
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  margin-bottom: 10px;
+}
+
+.CompanyCard-button:hover {
+  background-color: rgba(52, 181, 203, 0.7);
+}
+
+.CompanyCard-info {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  border-bottom: 1px dashed black;
+  margin-bottom: 1%;
+}
+
+.CompanyCard-info > * {
+  margin-top: 1%;
+  margin-bottom: 1%;
+  margin-left: 1%;
+}
+
+.card-subtitle {
+  font-size: 1.1em;
+}
+@media (min-width: 768px) {
+  .CompanyCard {
+    width: 62vw;
+  }
+
+  .CompanyCard-body {
+    width: 45vw;
+  }
+  .CompanyCard-logo {
+    display: inline-block;
+    border: 1.5px solid black;
+    height: 20vh;
+    width: 10vw;
+    margin-bottom: 2vh;
+    margin-top: 2vh;
+    margin-left: 8vw;
+  }
+}

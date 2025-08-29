@@ -1,0 +1,11 @@
+.NoResults-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  margin-bottom: 5vh;
+  margin-top: -3vh;
+}
+.NoResults-container > img {
+  max-height: 40vh;
+}

@@ -1,0 +1,27 @@
+.CandidateCard {
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  border: 1px solid black;
+  padding: 1%;
+  border-radius: 0px;
+  width: 70%;
+  margin: auto;
+}
+.CandidateCard-username {
+  color: rgb(52, 181, 203);
+}
+
+.CandidateCard-button {
+  background-color: rgb(52, 181, 203);
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+}
+.CandidateCard-button:hover {
+  background-color: rgba(52, 181, 203, 0.7);
+}
+@media (max-width: 768px) {
+  .CandidateCard {
+    width: 100%;
+  }
+  .CandidateCard-button {
+    width: 100%;
+  }
+}

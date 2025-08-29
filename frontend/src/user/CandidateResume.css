@@ -1,0 +1,31 @@
+#close-btn {
+  width: 50%;
+  margin: auto;
+  margin-bottom: 2vh;
+  margin-top: 1vh;
+  background-color: rgb(52, 181, 203);
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+}
+#open-btn {
+  background-color: rgb(52, 181, 203);
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  margin: 0;
+  font-size: larger;
+}
+.resume-content {
+  border: 1px solid black;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.2);
+  margin-bottom: 3vh;
+}
+#resume-model-dialog {
+  height: 100vh;
+  margin-top: -15vh;
+}
+#resume-modal-content {
+  height: 80vh;
+  border-radius: 0px;
+}
+.modal-content {
+  border: 1px solid black;
+  border-radius: 0px;
+}

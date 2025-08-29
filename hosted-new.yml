@@ -1,0 +1,69 @@
+# Node.js with React
+# Build a Node.js project that uses React.
+# Add steps that analyze code, save build artifacts, deploy, and more:
+# https://docs.microsoft.com/azure/devops/pipelines/languages/javascript
+
+trigger:
+  - main
+
+pool:
+  name: hosted-new
+
+steps:
+  - task: NodeTool@0
+    inputs:
+      versionSpec: "18.x"
+    displayName: "Install Node.js"
+
+  - task: Npm@1
+    displayName: npm install frontend
+    inputs:
+      command: "install"
+      workingDir: "jobworx-frontend"
+  - task: Npm@1
+    displayName: npm install backend
+    inputs:
+      command: "install"
+      workingDir: "jobworx-backend"
+  - task: Npm@1
+    displayName: npm build frontend
+    inputs:
+      command: "custom"
+      workingDir: "jobworx-frontend"
+      customCommand: "run build"
+  - task: CopyFiles@2
+    inputs:
+      Contents: |
+        jobworx-frontend/build/**
+        jobworx-backend/**
+      TargetFolder: "$(Build.ArtifactStagingDirectory)"
+  - task: PublishBuildArtifacts@1
+    inputs:
+      PathtoPublish: "$(Build.ArtifactStagingDirectory)"
+      ArtifactName: "release"
+      publishLocation: "Container"
+
+  # Install Azure DevOps extension
+  - bash: az extension add -n azure-devops
+    displayName: "Install Azure DevOps extension"
+
+  - script: npm install -g pm2
+    displayName: "Install PM2"
+
+  - task: AzureCLI@2
+    displayName: "Set Startup Command for Backend"
+    inputs:
+      azureSubscription: "Azure subscription 1 (b01221c7-ab90-4577-9568-880d26e6b218)"
+      scriptType: "bash"
+      scriptLocation: "inlineScript"
+      inlineScript: |
+        az webapp config appsettings set --name jobworx-api --resource-group jobworx-deployment-2 --settings "WEBSITE_STARTUP_FILE=npm start --prefix /home/site/wwwroot/"
+
+  - task: AzureCLI@2
+    displayName: "Set Startup Command for Frontend"
+    inputs:
+      azureSubscription: "Azure subscription 1 (b01221c7-ab90-4577-9568-880d26e6b218)"
+      scriptType: "bash"
+      scriptLocation: "inlineScript"
+      inlineScript: |
+        az webapp config appsettings set --name jobworx --resource-group jobworx-deployment-2 --settings "WEBSITE_STARTUP_FILE=pm2 serve /home/site/wwwroot/build --no-daemon --spa"
